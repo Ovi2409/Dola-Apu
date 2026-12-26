@@ -1,0 +1,903 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Anniversary | Dola & Samsujjaman</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#fffaf3;
+    color:#60452f;
+    overflow-x:hidden;
+}
+
+:root{
+    --gold:#c49a55;
+    --darkgold:#98713a;
+    --cream:#fffaf3;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(30,20,15,.55),rgba(30,20,15,.68)),
+    url('d.jpeg') center/cover no-repeat;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:25px;
+    position:relative;
+}
+
+.hero-content{
+    max-width:850px;
+    color:white;
+    animation:fadeIn 2s ease;
+}
+
+.small-title{
+    letter-spacing:7px;
+    font-size:13px;
+    color:#f6d99e;
+}
+
+.hero h1{
+    font-family:'Great Vibes',cursive;
+    font-size:clamp(60px,11vw,115px);
+    color:#f5d99e;
+    font-weight:400;
+    margin:20px 0;
+    text-shadow:0 3px 20px #000;
+}
+
+.names{
+    font-family:'Playfair Display',serif;
+    font-size:clamp(28px,6vw,48px);
+    letter-spacing:3px;
+}
+
+.hero p{
+    margin:20px auto;
+    line-height:2;
+    max-width:550px;
+    color:#fff4df;
+}
+
+.gold-line{
+    width:100px;
+    height:2px;
+    background:var(--gold);
+    margin:20px auto;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 35px;
+    background:linear-gradient(135deg,#f6dda8,#b98b43);
+    border:none;
+    border-radius:50px;
+    color:#392818;
+    font-weight:600;
+    letter-spacing:1px;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 5px 20px #0003;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 8px 25px #d4a85c88;
+}
+
+/* SECTIONS */
+
+section{
+    padding:85px 20px;
+    text-align:center;
+}
+
+.section-title{
+    font-family:'Great Vibes',cursive;
+    font-size:60px;
+    color:var(--darkgold);
+    margin-bottom:15px;
+}
+
+.subtitle{
+    font-size:12px;
+    letter-spacing:3px;
+    color:#9b7951;
+    margin-bottom:35px;
+}
+
+.intro{
+    max-width:750px;
+    margin:auto;
+    line-height:2.2;
+    color:#80664e;
+    font-size:15px;
+}
+
+.heart{
+    color:#c58b78;
+    font-size:25px;
+    margin:20px;
+}
+
+/* PHOTO */
+
+.photo-section{
+    background:#f6eddf;
+}
+
+.photo-frame{
+    max-width:550px;
+    margin:35px auto;
+    padding:12px;
+    border:2px solid var(--gold);
+    background:white;
+    box-shadow:0 15px 45px #8e704333;
+    border-radius:8px;
+}
+
+.photo-frame img{
+    width:100%;
+    display:block;
+    max-height:650px;
+    object-fit:cover;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.photo-frame img:hover{
+    transform:scale(1.015);
+}
+
+.photo-caption{
+    font-family:'Great Vibes',cursive;
+    font-size:38px;
+    color:var(--darkgold);
+    padding:15px;
+}
+
+/* ISLAMIC WISH */
+
+.wishes{
+    background:#fffaf3;
+}
+
+.wish-card{
+    max-width:800px;
+    margin:35px auto;
+    padding:45px 30px;
+    background:white;
+    border:1px solid #e7d1a9;
+    box-shadow:0 10px 35px #9b78451a;
+    border-radius:15px;
+    line-height:2.3;
+    color:#72573d;
+}
+
+.wish-card .dua{
+    font-family:'Playfair Display',serif;
+    font-size:23px;
+    color:#9d773c;
+    margin-bottom:20px;
+}
+
+/* GALLERY */
+
+.memories{
+    background:#f6eddf;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    max-width:1050px;
+    margin:40px auto;
+}
+
+.gallery img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border-radius:10px;
+    border:3px solid white;
+    box-shadow:0 8px 20px #0002;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.gallery img:hover{
+    transform:translateY(-7px) scale(1.02);
+    box-shadow:0 12px 30px #c49a5577;
+}
+
+/* FINAL SECTION */
+
+.final{
+    background:linear-gradient(135deg,#35281e,#72512f);
+    color:white;
+    padding:90px 20px 55px;
+}
+
+.final .section-title{
+    color:#f4d79f;
+}
+
+.final p{
+    max-width:700px;
+    margin:20px auto;
+    line-height:2.2;
+    color:#f8e8ce;
+}
+
+/* MAHIN & EVA */
+
+.sender{
+    max-width:700px;
+    margin:55px auto 0;
+    padding:35px 20px;
+    border-top:1px solid #c49a55;
+    border-bottom:1px solid #c49a55;
+}
+
+.sender-title{
+    font-family:'Great Vibes',cursive;
+    font-size:43px;
+    color:#f5d99e;
+    margin-bottom:15px;
+}
+
+.sender h2{
+    font-family:'Playfair Display',serif;
+    font-size:clamp(30px,6vw,43px);
+    color:white;
+    letter-spacing:3px;
+    margin:15px 0;
+}
+
+.sender p{
+    font-size:14px;
+    color:#f8e8ce;
+    line-height:2;
+}
+
+.sender .last{
+    font-family:'Great Vibes',cursive;
+    font-size:30px;
+    color:#f5d99e;
+    margin-top:20px;
+}
+
+/* FOOTER */
+
+footer{
+    padding:25px;
+    background:#251b14;
+    color:#d7bb8c;
+    text-align:center;
+    font-size:12px;
+    letter-spacing:2px;
+}
+
+/* FLOATING HEARTS */
+
+.heart-float{
+    position:fixed;
+    bottom:-30px;
+    font-size:20px;
+    pointer-events:none;
+    z-index:20;
+    animation:floatUp 7s linear forwards;
+}
+
+@keyframes floatUp{
+    to{
+        transform:translateY(-110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* FLOWER PETALS */
+
+.petal{
+    position:fixed;
+    top:-30px;
+    pointer-events:none;
+    z-index:10;
+    animation:petalFall linear forwards;
+}
+
+@keyframes petalFall{
+    to{
+        transform:translateY(110vh) rotate(720deg);
+        opacity:0;
+    }
+}
+
+/* IMAGE VIEWER */
+
+.viewer{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:#000e;
+    z-index:100;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.viewer img{
+    max-width:95%;
+    max-height:85vh;
+    object-fit:contain;
+    border:4px solid #d6b16f;
+    border-radius:8px;
+}
+
+.viewer span{
+    position:absolute;
+    top:20px;
+    right:30px;
+    font-size:40px;
+    color:white;
+    cursor:pointer;
+}
+
+/* MUSIC */
+
+.music-btn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    z-index:50;
+    width:52px;
+    height:52px;
+    border-radius:50%;
+    border:1px solid #d9b66f;
+    background:#fffaf3;
+    color:#98713a;
+    font-size:23px;
+    cursor:pointer;
+    box-shadow:0 5px 20px #0002;
+}
+
+@media(max-width:700px){
+
+    .gallery{
+        grid-template-columns:repeat(2,1fr);
+        gap:10px;
+    }
+
+    .gallery img{
+        height:190px;
+    }
+
+    section{
+        padding:65px 17px;
+    }
+
+    .section-title{
+        font-size:48px;
+    }
+
+    .wish-card{
+        padding:30px 20px;
+    }
+}
+
+@media(max-width:400px){
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+    .gallery img{
+        height:260px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="music" loop preload="auto">
+    <source src="d.ogg" type="audio/ogg">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()" id="musicButton">
+    ♫
+</button>
+
+
+<!-- HERO -->
+
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="small-title">
+            A SPECIAL CELEBRATION OF LOVE
+        </div>
+
+        <h1>Happy Anniversary</h1>
+
+        <div class="gold-line"></div>
+
+        <div class="names">
+            Dola & Samsujjaman
+        </div>
+
+        <p>
+            Two hearts, one beautiful journey.
+            May your love story continue to bloom
+            with every passing year.
+        </p>
+
+        <button class="btn" onclick="enterWebsite()">
+            Celebrate Their Love ♡
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- INTRO -->
+
+<section id="main">
+
+    <div class="section-title">
+        A Beautiful Journey
+    </div>
+
+    <div class="subtitle">
+        MADE WITH LOVE & PRAYERS
+    </div>
+
+    <div class="intro">
+
+        Some bonds are written with love,
+        strengthened with patience, and blessed by Allah.
+
+        Today, we celebrate two beautiful souls,
+        Dola and Samsujjaman, and the wonderful journey
+        they share together.
+
+        May every new chapter bring more happiness,
+        kindness and countless reasons to smile.
+
+    </div>
+
+    <div class="heart">♡ ♥ ♡</div>
+
+</section>
+
+
+<!-- COUPLE PHOTO -->
+
+<section class="photo-section">
+
+    <div class="section-title">
+        Together Forever
+    </div>
+
+    <div class="subtitle">
+        A MOMENT TO CHERISH
+    </div>
+
+    <div class="photo-frame">
+
+        <img src="d.jpeg"
+             alt="Dola and Samsujjaman"
+             onclick="openViewer(this.src)">
+
+        <div class="photo-caption">
+            Dola & Samsujjaman
+        </div>
+
+    </div>
+
+    <p class="intro">
+        A lifetime of memories, a thousand little smiles,
+        and one love that makes every moment special.
+    </p>
+
+</section>
+
+
+<!-- ISLAMIC WISH -->
+
+<section class="wishes">
+
+    <div class="section-title">
+        A Special Dua
+    </div>
+
+    <div class="subtitle">
+        A WISH FROM THE HEART
+    </div>
+
+    <div class="wish-card">
+
+        <div class="dua">
+            May Allah Keep You Together, Always. 🤍
+        </div>
+
+        May Allah bless your marriage with endless love,
+        peace, mercy and happiness.
+
+        May He fill your home with Barakah,
+        your hearts with Sabr, and your lives with countless blessings.
+
+        May you always be each other's comfort
+        during difficult days and each other's happiness
+        during beautiful moments.
+
+        May your bond grow stronger with every passing year.
+
+        May Allah protect your beautiful relationship
+        from every hardship and reunite you both
+        in Jannatul Firdaus.
+
+        <br><br>
+
+        <strong>
+            Ameen. 🤲
+        </strong>
+
+        <div class="heart">♡</div>
+
+    </div>
+
+</section>
+
+
+<!-- CUTE WISH -->
+
+<section class="photo-section">
+
+    <div class="section-title">
+        A Little Love Note
+    </div>
+
+    <div class="subtitle">
+        SWEET WORDS FOR TWO BEAUTIFUL SOULS
+    </div>
+
+    <div class="intro">
+
+        To Dola & Samsujjaman,
+
+        <br><br>
+
+        May you never run out of reasons to smile at each other.
+
+        May your little arguments end in laughter,
+        your ordinary days become beautiful memories,
+        and your hearts always find their way back to each other.
+
+        <br><br>
+
+        Keep choosing each other, keep caring for each other,
+        and keep making life a little sweeter together.
+
+        <br><br>
+
+        You two deserve all the happiness in the world! ❤️
+
+    </div>
+
+</section>
+
+
+<!-- FINAL WISH -->
+
+<section class="final">
+
+    <div class="section-title">
+        Forever & Always
+    </div>
+
+    <div class="gold-line"></div>
+
+    <p>
+
+        Happy Anniversary, Dola & Samsujjaman! ❤️
+
+        <br><br>
+
+        May your love remain pure,
+        your companionship remain strong,
+        and your journey together remain filled
+        with Allah's blessings.
+
+        <br><br>
+
+        Here's to many more years of love,
+        laughter, togetherness and beautiful memories.
+
+        <br><br>
+
+        May Allah bless you both today and always.
+
+        <br><br>
+
+        Ameen. 🤲
+
+    </p>
+
+
+    <!-- FROM MAHIN & EVA -->
+
+    <div class="sender">
+
+        <div class="sender-title">
+            With Love & Best Wishes
+        </div>
+
+        <h2>
+            Mahin & Eva
+        </h2>
+
+        <p>
+            Sending you both lots of love,
+            happiness and heartfelt duas.
+
+            <br><br>
+
+            May Allah bless your beautiful journey
+            with endless joy, peace and togetherness.
+        </p>
+
+        <div class="last">
+            Forever with love. 🤍
+        </div>
+
+        <div style="font-size:30px;margin-top:20px;color:#f5d99e;">
+            ♡ ♥ ♡
+        </div>
+
+        <p style="margin-top:25px;letter-spacing:2px;">
+            HAPPY ANNIVERSARY!
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    MADE WITH LOVE & DUAS ❤️
+
+    <br><br>
+
+    DOLA & SAMSUJJAMAN
+
+    <br><br>
+
+    SPECIAL WISHES FROM MAHIN & EVA
+
+</footer>
+
+
+<!-- PHOTO VIEWER -->
+
+<div class="viewer"
+     id="viewer"
+     onclick="closeViewer()">
+
+    <span>&times;</span>
+
+    <img id="viewerImage" src="" alt="Enlarged memory">
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const music = document.getElementById("music");
+
+const musicButton =
+document.getElementById("musicButton");
+
+let animationStarted = false;
+
+
+// ENTER WEBSITE
+
+function enterWebsite(){
+
+    document.getElementById("main")
+    .scrollIntoView({
+        behavior:"smooth"
+    });
+
+    music.play().then(()=>{
+
+        musicButton.innerHTML="♫";
+
+    }).catch(()=>{
+
+        musicButton.innerHTML="♪";
+
+    });
+
+    if(!animationStarted){
+
+        animationStarted=true;
+
+        startHearts();
+
+        startPetals();
+
+    }
+
+}
+
+
+// MUSIC CONTROL
+
+function toggleMusic(){
+
+    if(music.paused){
+
+        music.play();
+
+        musicButton.innerHTML="♫";
+
+    }else{
+
+        music.pause();
+
+        musicButton.innerHTML="♪";
+
+    }
+
+}
+
+
+// FLOATING HEARTS
+
+function startHearts(){
+
+    setInterval(()=>{
+
+        const heart =
+        document.createElement("div");
+
+        heart.className="heart-float";
+
+        heart.innerHTML=
+        ["♡","♥","🤍","💕"][Math.floor(Math.random()*4)];
+
+        heart.style.left=
+        Math.random()*100+"vw";
+
+        heart.style.animationDuration=
+        (5+Math.random()*4)+"s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(()=>{
+            heart.remove();
+        },9000);
+
+    },800);
+
+}
+
+
+// FLOWER PETALS
+
+function startPetals(){
+
+    setInterval(()=>{
+
+        const petal =
+        document.createElement("div");
+
+        petal.className="petal";
+
+        petal.innerHTML=
+        ["🌸","🌹","🌺","✿"][Math.floor(Math.random()*4)];
+
+        petal.style.left=
+        Math.random()*100+"vw";
+
+        petal.style.animationDuration=
+        (7+Math.random()*5)+"s";
+
+        petal.style.fontSize=
+        (12+Math.random()*15)+"px";
+
+        document.body.appendChild(petal);
+
+        setTimeout(()=>{
+            petal.remove();
+        },12000);
+
+    },1200);
+
+}
+
+
+// OPEN IMAGE
+
+function openViewer(src){
+
+    document.getElementById("viewerImage").src=src;
+
+    document.getElementById("viewer").style.display="flex";
+
+}
+
+
+// CLOSE IMAGE
+
+function closeViewer(){
+
+    document.getElementById("viewer").style.display="none";
+
+}
+
+
+// ESCAPE BUTTON
+
+document.addEventListener("keydown",function(e){
+
+    if(e.key==="Escape"){
+
+        closeViewer();
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
